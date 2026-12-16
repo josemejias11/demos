@@ -3,3 +3,8 @@ node_modules/
 test-results/
 dist/
 .idea/
+
+# Standard ignores (demos cleanup)
+playwright-report/
+blob-report/
+.env
