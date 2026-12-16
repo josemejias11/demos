@@ -1,4 +1,6 @@
-# QA Test Suite
+# ResortPass — Playwright Demo
+
+Target site: https://www.resortpass.com · Part of the [demos portfolio](https://github.com/josemejias11/demos).
 
 This project uses Playwright for end-to-end testing.
 

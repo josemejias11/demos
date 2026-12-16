@@ -1,0 +1,9 @@
+
+# Standard ignores (demos cleanup)
+node_modules/
+test-results/
+playwright-report/
+blob-report/
+.DS_Store
+.idea/
+.env
