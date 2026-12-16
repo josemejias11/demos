@@ -4,3 +4,8 @@ node_modules/
 test-results/
 package-lock.json
 .idea/
+
+# Standard ignores (demos cleanup)
+playwright-report/
+blob-report/
+.env
