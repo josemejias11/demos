@@ -2,3 +2,9 @@
 node_modules/
 test-results/
 .DS_Store
+
+# Standard ignores (demos cleanup)
+playwright-report/
+blob-report/
+.idea/
+.env

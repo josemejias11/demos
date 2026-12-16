@@ -1,7 +1,7 @@
 {
-  "name": "playwright-test-suite",
+  "name": "testlio-playwright-demo",
   "version": "1.0.0",
-  "description": "Minimal Playwright test suite setup",
+  "description": "Playwright demo suite for testlio.com",
   "scripts": {
     "test": "playwright test",
     "playwright": "playwright test"
